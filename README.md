@@ -9,7 +9,7 @@ This repository is **public and read-only** for viewers. Feel free to browse, bo
 
 | # | Topic | Guide | Video |
 | :--- | :--- | :--- | :--- |
-| `01` | **System Design** — System Design Explained in 15 Minutes (Instagram-lite + Human & AI Loop) | [system-design-cheat-sheet.md](system-design/01-system-design-in-15-minutes/system-design-cheat-sheet.md) | *Link added once published* |
+| `01` | **System Design** — System Design Explained in 15 Minutes (Instagram-lite + Human & AI Loop) | [system-design-cheat-sheet.md](system-design/01-system-design-in-15-minutes/system-design-cheat-sheet.md) | [Watch on YouTube](https://youtu.be/T4EzanlSNGU) |
 
 ## Repository Layout
 
