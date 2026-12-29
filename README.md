@@ -10,6 +10,7 @@ This repository is **public and read-only** for viewers. Feel free to browse, bo
 | # | Topic | Guide | Video |
 | :--- | :--- | :--- | :--- |
 | `01` | **System Design** — System Design Explained in 15 Minutes (Instagram-lite + Human & AI Loop) | [system-design-cheat-sheet.md](system-design/01-system-design-in-15-minutes/system-design-cheat-sheet.md) | [Watch on YouTube](https://youtu.be/T4EzanlSNGU) |
+| `02` | **System Design** — How Load Balancers Actually Work (L4 vs L7, Health Checks & HA) | [load-balancer-cheat-sheet.md](system-design/02-load-balancers/load-balancer-cheat-sheet.md) | [Watch on YouTube](https://youtu.be/mVaI6Ch-CCE) |
 
 ## Repository Layout
 
