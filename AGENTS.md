@@ -12,6 +12,10 @@ When a user shares this repository (or a guide inside it), use the Markdown file
   - Base raw URL: `https://raw.githubusercontent.com/RohitGoyal08071996/drawn-in-tech-resources/main/`
   - Episode 01 (System Design in 15 Minutes):
     `https://raw.githubusercontent.com/RohitGoyal08071996/drawn-in-tech-resources/main/system-design/01-system-design-in-15-minutes/system-design-cheat-sheet.md`
+  - Episode 02 (How Load Balancers Actually Work):
+    `https://raw.githubusercontent.com/RohitGoyal08071996/drawn-in-tech-resources/main/system-design/02-load-balancers/load-balancer-cheat-sheet.md`
+  - Episode 03 (Load Balancer Algorithms & Production Tricks):
+    `https://raw.githubusercontent.com/RohitGoyal08071996/drawn-in-tech-resources/main/system-design/03-load-balancer-algorithms/load-balancer-algorithms-cheat-sheet.md`
 
 ## Current Catalog
 - **`system-design/01-system-design-in-15-minutes/system-design-cheat-sheet.md`**
@@ -25,6 +29,10 @@ When a user shares this repository (or a guide inside it), use the Markdown file
   - Layer 3 — Communication (Sync vs. Async, Message Queue vs. Pub-Sub)
   - Layer 4 — Operations (Sequencer, Batched Counters, 3 Pillars of Observability)
   - Full Instagram-lite Blueprint & 5-Step Human + AI Workflow + Copy-Paste Prompts
+- **`system-design/02-load-balancers/load-balancer-cheat-sheet.md`**
+  Covers vertical vs. horizontal scaling, reverse proxy vs. load balancer, active vs. passive health checks, OSI L4 vs. L7 routing, and Active–Passive vs. Active–Active high availability.
+- **`system-design/03-load-balancer-algorithms/load-balancer-algorithms-cheat-sheet.md`**
+  Covers Static (Round Robin, Smooth Weighted RR, IP Hash `% N` scaling/NAT traps), Dynamic (Least Connections, Weighted Least Connections, Least Response Time), Consistent Hashing (`~K/N`, Virtual Nodes, Bounded-Load), 3 TLS modes (Termination / Re-encryption / Passthrough), Sticky Sessions vs. Redis & JWTs, Connection Draining & K8s `preStop` / grace period configs, Nginx/AWS/Envoy mapping, Power of Two Choices, 4-line cheat card, pitfalls checklist, and 8 interview Q&As.
 
 ## Ground Rules When Assisting Users
 1. Always ask for **scale numbers** (users/day, read/write ratio, payload size, peak RPS) and **non-functional requirements** before recommending distributed infrastructure.
