@@ -12,6 +12,7 @@ This repository is **public and read-only** for viewers. Feel free to browse, bo
 | `01` | **System Design** — System Design Explained in 15 Minutes (Instagram-lite + Human & AI Loop) | [system-design-cheat-sheet.md](system-design/01-system-design-in-15-minutes/system-design-cheat-sheet.md) | [Watch on YouTube](https://youtu.be/T4EzanlSNGU) |
 | `02` | **System Design** — How Load Balancers Actually Work (L4 vs L7, Health Checks & HA) | [load-balancer-cheat-sheet.md](system-design/02-load-balancers/load-balancer-cheat-sheet.md) | [Watch on YouTube](https://youtu.be/mVaI6Ch-CCE) |
 | `03` | **System Design** — Load Balancer Algorithms & Production Tricks (Static, Dynamic, Consistent Hashing, TLS, Redis & Draining) | [load-balancer-algorithms-cheat-sheet.md](system-design/03-load-balancer-algorithms/load-balancer-algorithms-cheat-sheet.md) | [Watch on YouTube](https://youtu.be/FqE1KoP0pzc) |
+| `04` | **Backend & System Design** — Caching Strategies Explained (Cache-Aside, Read-Through, Write-Through, Write-Behind, TTL/DEL, LRU/LFU & Stampede Fixes) | [caching-strategies-cheat-sheet.md](system-design/04-caching-strategies/caching-strategies-cheat-sheet.md) | *Publishing soon* |
 
 ## Repository Layout
 
